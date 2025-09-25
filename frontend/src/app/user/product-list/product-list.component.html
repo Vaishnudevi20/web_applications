@@ -1,0 +1,25 @@
+<div *ngIf="loading" class="card">Loading...</div>
+<div *ngIf="!loading && error" class="card" style="border-color:#e74c3c;">
+  <div style="font-weight:600; color:#e74c3c;">{{ error }}</div>
+  <div class="text-muted">Please try again or refresh the page.</div>
+</div>
+<div *ngIf="!loading && !error && products.length === 0" class="card">
+  <div style="font-weight:600;">No products found</div>
+  <div class="text-muted">Please check back later.</div>
+</div>
+<div *ngIf="!loading && !error && products.length > 0" class="grid">
+  <div *ngFor="let p of products" class="card item">
+    <img *ngIf="p.imagePath" [src]="p.imagePath" alt="{{p.name}}" />
+    <div style="display:flex; justify-content:space-between; align-items:center; gap: .5rem;">
+      <div>
+        <div style="font-weight:600;">{{ p.name }}</div>
+        <div class="text-muted">{{ p.description }}</div>
+      </div>
+      <div class="badge badge-info">₹ {{ p.price | number:'1.0-0' }}</div>
+    </div>
+    <div class="button-row" style="margin-top:.5rem;">
+  <button class="btn btn-primary" (click)="addToCart(p)">Add to cart</button>
+      <button class="btn btn-outline">Details</button>
+    </div>
+  </div>
+</div>

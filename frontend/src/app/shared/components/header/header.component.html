@@ -1,0 +1,19 @@
+<header class="header-bar">
+  <div class="container" style="display:flex; align-items:center; gap:1rem; justify-content:space-between;">
+    <div style="display:flex; align-items:center; gap:.75rem;">
+      <img src="assets/images/logo.png" alt="QuickBite" style="height:36px; border-radius: 6px;" />
+      <div class="header-title">QuickBite</div>
+    </div>
+    <nav style="display:flex; gap:.75rem;">
+      <a class="btn btn-outline" routerLink="/user/products">Products</a>
+      <a class="btn btn-outline" routerLink="/user/cart">Cart</a>
+      <a class="btn btn-primary" routerLink="/admin">Admin</a>
+      <ng-container *ngIf="!auth.isAuthenticated; else loggedIn">
+        <a class="btn btn-success" routerLink="/login">Login</a>
+      </ng-container>
+      <ng-template #loggedIn>
+        <button class="btn btn-danger" (click)="logout()">Logout</button>
+      </ng-template>
+    </nav>
+  </div>
+</header>

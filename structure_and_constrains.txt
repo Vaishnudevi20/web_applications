@@ -1,0 +1,97 @@
+Project type = web application 
+Project title = Food Delivery Platform for reference ( Zomato)
+
+Application name:Quick bite
+
+Languages
+Frontend=" java angular", html, css, js, bootstrap 
+Back-end="java springboot"
+Interface="RESTAPI"
+Database="hybernet"
+
+NOTE : important/mandatory 
+Need to add extra feature : if an user complete 5 orders then 6th order should be Free delivery
+------------------------------------------------------------------------------------------------
+Structure of the project
+------------------------------------------------------------------------------------------------
+src/
+├── app/
+│   ├── admin/
+│   │   ├── admin.module.ts
+│   │   ├── admin-routing.module.ts
+│   │   ├── admin-dashboard/
+│   │   │   ├── admin-dashboard.component.ts
+│   │   │   ├── admin-dashboard.component.html
+│   │   │   └── admin-dashboard.component.css
+│   │   ├── category/
+│   │   │   ├── category.component.ts
+│   │   │   ├── category.component.html
+│   │   │   └── category.component.css
+│   │   ├── product/
+│   │   │   ├── product.component.ts
+│   │   │   ├── product.component.html
+│   │   │   └── product.component.css
+│   │   ├── orders/
+│   │   │   ├── orders.component.ts
+│   │   │   ├── orders.component.html
+│   │   │   └── orders.component.css
+│   │   ├── customers/
+│   │   │   ├── customers.component.ts
+│   │   │   ├── customers.component.html
+│   │   │   └── customers.component.css
+│   │   └── login/
+│   │       ├── login.component.ts
+│   │       ├── login.component.html
+│   │       └── login.component.css
+│   │
+│   ├── user/
+│   │   ├── user.module.ts
+│   │   ├── user-routing.module.ts
+│   │   ├── user-dashboard/
+│   │   │   ├── user-dashboard.component.ts
+│   │   │   ├── user-dashboard.component.html
+│   │   │   └── user-dashboard.component.css
+│   │   ├── product-list/
+│   │   │   ├── product-list.component.ts
+│   │   │   ├── product-list.component.html
+│   │   │   └── product-list.component.css
+│   │   ├── cart/
+│   │   │   ├── cart.component.ts
+│   │   │   ├── cart.component.html
+│   │   │   └── cart.component.css
+│   │   ├── checkout/
+│   │   │   ├── checkout.component.ts
+│   │   │   ├── checkout.component.html
+│   │   │   └── checkout.component.css
+│   │   └── user-profile/
+│   │       ├── user-profile.component.ts
+│   │       ├── user-profile.component.html
+│   │       └── user-profile.component.css
+│   │
+│   ├── shared/
+│   │   ├── models/
+│   │   │   └── product.model.ts
+│   │   ├── services/
+│   │   │   └── product.service.ts
+│   │   └── components/
+│   │       └── header/
+│   │           ├── header.component.ts
+│   │           ├── header.component.html
+│   │           └── header.component.css
+│   │
+│   ├── app-routing.module.ts
+│   └── app.component.ts
+│   └── app.module.ts
+│
+├── assets/
+│   └── images/
+│       └── logo.png
+│
+├── environments/
+│   ├── environment.ts
+│   └── environment.prod.ts
+│
+├── index.html
+├── main.ts
+├── styles.css
+
